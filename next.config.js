@@ -64,6 +64,11 @@ module.exports = {
         destination: "/rescue",
         permanent: true,
       },
+      {
+        source: "/kinney",
+        destination: "https://kinney-walk.asbreckenridge.workers.dev/",
+        permanent: false,
+      },
     ];
   },
   async rewrites() {
